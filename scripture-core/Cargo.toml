@@ -1,0 +1,4 @@
+[package]
+name = "scripture-core"
+version.workspace = true
+edition.workspace = true
